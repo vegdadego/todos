@@ -1,0 +1,22 @@
+{
+    "@@locale": "en",
+    "counterAppBarTitle": "Counter",
+    "@counterAppBarTitle": {
+        "description": "Text shown in the AppBar of the Counter Page"
+    },
+    "editTodoAddAppBarTitle": "Create Todo",
+    "editTodoEditAppBarTitle": "Edit Todo",
+    "editTodoTitleLabel": "Title",
+    "editTodoDescriptionLabel": "Description",
+    "statsAppBarTitle": "Stats",
+    "statsCompletedTodosText": "Completed Todos",
+    "statsActiveTodosText": "Active Todos",
+    "todosOverviewSnackbarTodoDeleted": "Deleted {title}",
+    "@todosOverviewSnackbarTodoDeleted": {
+        "placeholders": {
+            "title": {}
+        }
+    },
+    "todosOverviewSnackbarUndoButtonTitle": "Undo",
+    "todosOverviewEmptyText": "No todos found"
+}

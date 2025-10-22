@@ -1,0 +1,22 @@
+{
+    "@@locale": "es",
+    "counterAppBarTitle": "Contador",
+    "@counterAppBarTitle": {
+        "description": "Texto mostrado en la AppBar de la página del contador"
+    },
+    "editTodoAddAppBarTitle": "Crear Tarea",
+    "editTodoEditAppBarTitle": "Editar Tarea",
+    "editTodoTitleLabel": "Título",
+    "editTodoDescriptionLabel": "Descripción",
+    "statsAppBarTitle": "Estadísticas",
+    "statsCompletedTodosText": "Tareas Completadas",
+    "statsActiveTodosText": "Tareas Activas",
+    "todosOverviewSnackbarTodoDeleted": "Eliminado {title}",
+    "@todosOverviewSnackbarTodoDeleted": {
+        "placeholders": {
+            "title": {}
+        }
+    },
+    "todosOverviewSnackbarUndoButtonTitle": "Deshacer",
+    "todosOverviewEmptyText": "No se encontraron tareas"
+}
